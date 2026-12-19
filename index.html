@@ -1,50 +1,89 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Game Demo</title>
-  <style>
-    body {
-      background: #101426;
-      color: white;
-      font-family: Arial;
-      text-align: center;
-      padding: 20px;
-    }
-    h1 { color: gold; }
-    .game {
-      background: #202b45;
-      padding: 25px;
-      margin: 15px auto;
-      border-radius: 12px;
-      max-width: 320px;
-    }
-    button {
-      background: gold;
-      border: 0;
-      padding: 12px 25px;
-      border-radius: 8px;
-      font-weight: bold;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAME CENTER</title>
+
+<style>
+body {
+  margin: 0;
+  background: #10101c;
+  color: white;
+  font-family: Arial;
+}
+header {
+  background: #20203a;
+  padding: 20px;
+  text-align: center;
+  color: gold;
+}
+h2 {
+  color: gold;
+  margin-left: 15px;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 15px;
+}
+.card {
+  background: #252542;
+  padding: 20px 10px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #555;
+}
+.card button {
+  background: gold;
+  border: none;
+  padding: 10px;
+  border-radius: 7px;
+  font-weight: bold;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #aaa;
+}
+</style>
 </head>
+
 <body>
 
-<h1>GAME CENTER</h1>
-<p>Selamat Datang di Game Demo</p>
+<header>
+<h1>🎮 GAME CENTER</h1>
+<p>Portal Game Demo</p>
+</header>
 
-<div class="game">
-  <h2>PRAGMATIC PLAY</h2>
-  <p>Game Demo</p>
-  <button onclick="alert('Game demo dipilih!')">BUKA GAME</button>
+<h2>PRAGMATIC PLAY</h2>
+<div class="container">
+<div class="card">
+<h3>Game Demo 01</h3>
+<button onclick="alert('Demo dipilih!')">LIHAT</button>
+</div>
+<div class="card">
+<h3>Game Demo 02</h3>
+<button onclick="alert('Demo dipilih!')">LIHAT</button>
+</div>
 </div>
 
-<div class="game">
-  <h2>PG SOFT</h2>
-  <p>Game Demo</p>
-  <button onclick="alert('Game demo dipilih!')">BUKA GAME</button>
+<h2>PG SOFT</h2>
+<div class="container">
+<div class="card">
+<h3>Game Demo 03</h3>
+<button onclick="alert('Demo dipilih!')">LIHAT</button>
 </div>
+<div class="card">
+<h3>Game Demo 04</h3>
+<button onclick="alert('Demo dipilih!')">LIHAT</button>
+</div>
+</div>
+
+<footer>
+GAME CENTER © 2026
+</footer>
 
 </body>
 </html>
